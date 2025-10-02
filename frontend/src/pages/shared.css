@@ -1,0 +1,26 @@
+.endpoints-page,
+.analytics-page,
+.settings-page {
+  padding: 2rem;
+}
+
+.endpoints-content,
+.analytics-content,
+.settings-content {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-top: 1.5rem;
+}
+
+h1 {
+  font-size: 1.875rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+p {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
